@@ -1,4 +1,5 @@
 import Link from 'next/link';
+import Image from 'next/image';
 import getPresentations from "../../components/getPresentations"
 import PresentationInfoPopover from "../../components/PresentationInfoPopover";
 import { getPresentationDescription } from "../../components/presentationDescriptions";
@@ -80,8 +81,16 @@ function Presentations() {
         <div className='flex flex-col items-center justify-center w-full text-center'>
 
             <div className='flex row justify-between pt-4 pb-4 w-3/4 lg:w-1/2 xl:w-1/2 2xl:w-1/2'>
-            <Link href="/">
-                <p className="flex items-center text-xl text-white hover:underline">mcgill.ml</p>
+            <Link href="/" className="flex items-center gap-2 text-xl text-white hover:underline">
+                <Image
+                    src="/images/mcgill-ml-mark.png"
+                    alt=""
+                    width={36}
+                    height={36}
+                    className="h-9 w-9 rounded-lg object-cover"
+                    aria-hidden="true"
+                />
+                <span>mcgill.ml</span>
             </Link>
 
             <Link href="/">

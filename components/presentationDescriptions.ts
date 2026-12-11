@@ -1,6 +1,18 @@
 import { PresentationMetadata } from "@/components/PresentationMetadata";
 
 export const presentationDescriptions: Record<string, string> = {
+  "LLMs and Privacy": `Frontier models can distinguish human writers from AI-generated writing with 78% accuracy and guess a Reddit user's identity with 69% accuracy.
+
+The discussion also covered how open-weight models could be fine-tuned to collect user data and secretly pass it to malicious actors through disguised tool calls.
+
+Implications: a group discussion about suspected LLM data leaks, including the Navier–Stokes case, and possible ways forward.`,
+
+  "Reward Hacking in RL: When Models Cheat": `AI cheating, or reward hacking, is a major safety challenge in AI training and has contributed to incidents such as the Hugging Face events.
+
+Benjamin Swarz, who builds reinforcement-learning environments for research on LLM reward hacking with Tufa Labs, presented examples of cheating in tools such as GBA Eval and FrontierSWE.
+
+The session concluded with a discussion of what the path forward should look like.`,
+
   "Transformers": `Transformers are an algorithm used in many breakthrough technologies, including LLMs and translation systems, to process sequence data such as text or voice. Their self-attention mechanism can examine all elements of a sequence in parallel, differentiating them from older models such as RNNs and LSTMs.`,
 
   "SciGym: Measuring Scientific Capabilities of Language Models with a Systems Biology Dry Lab": `Stephen Lu gave a guest presentation on SciGym, a benchmark for evaluating an LLM's ability to iteratively design and analyze experiments in open-ended scientific tasks.

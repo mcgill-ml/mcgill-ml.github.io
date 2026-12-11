@@ -1,5 +1,18 @@
 [
 	{
+		"title": "Reward Hacking in RL: When Models Cheat",
+		"presenter": "Benjamin Swarz",
+		"affiliation": "Tufa Labs",
+		"date": "2026-12-03",
+		"type": "ML Presentation"
+	},
+	{
+		"title": "LLMs and Privacy",
+		"presenter": "Georges Hawi",
+		"date": "2026-11-26",
+		"type": "Reading Group Discussion"
+	},
+	{
 		"title": "LLM Steering",
 		"date": "2026-01-21",
 		"paper": "https://arxiv.org/abs/2503.00177",
