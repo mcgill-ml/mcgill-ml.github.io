@@ -179,6 +179,9 @@ export default function Home() {
             We are the McGill Machine Learning Group, a student-led university organization. Our mandate is investigating cutting-edge advancements in ML research, and experimenting with them in projects.
           </p>
           <p className="mt-6 text-lg text-white">
+            We also frequently discuss issues related to AI ethics and AI safety, on which we hold lively roundtable debates.
+          </p>
+          <p className="mt-6 text-lg text-white">
             We hold weekly student-led sessions discussing ML advancements. A few times a year, we directly invite professors, researchers, and ML startup founders, to hold public seminars for the student community through us.
           </p>
           <p className="mt-6 text-lg text-white">
